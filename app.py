@@ -173,8 +173,8 @@ def section_title(title, subtitle=None):
         st.markdown(f'<div class="small-muted">{subtitle}</div>', unsafe_allow_html=True)
 
 st.markdown("""<div style="display:flex;align-items:center;justify-content:space-between;margin:0 2px 13px 2px;gap:12px;">
-<div style="display:flex;align-items:center;gap:10px;"><div style="width:34px;height:34px;border-radius:11px;background:linear-gradient(145deg,#1A4770,#19A7A0);display:flex;align-items:center;justify-content:center;color:white;font-weight:900;font-size:14px;box-shadow:0 5px 14px rgba(24,95,130,.2);">DD</div><div style="font-size:.82rem;font-weight:800;letter-spacing:.04em;color:#203A59;">D.D VARIASI <span style="font-weight:500;color:#8190A3;">/ ANALYTICS</span></div></div>
-<div style="display:flex;align-items:center;gap:8px;"><span style="display:inline-block;width:7px;height:7px;border-radius:50%;background:#20A69A;"></span><span style="font-size:.7rem;font-weight:800;letter-spacing:.08em;color:#63758C;">ANALYTICS WORKSPACE</span><span style="font-size:.65rem;font-weight:800;color:#356AE6;background:#E8F0FF;border:1px solid #D6E4FF;border-radius:20px;padding:5px 9px;">UI REFRESH 02</span></div></div>""", unsafe_allow_html=True)
+<div style="display:flex;align-items:center;gap:10px;"><div style="width:34px;height:34px;border-radius:11px;background:linear-gradient(145deg,#1A4770,#19A7A0);display:flex;align-items:center;justify-content:center;color:white;font-weight:900;font-size:14px;box-shadow:0 5px 14px rgba(24,95,130,.2);">DD</div><div style="font-size:.82rem;font-weight:800;letter-spacing:.04em;color:#203A59;">D.D VARIASI</div></div>
+<div style="display:flex;align-items:center;gap:8px;"><span style="display:inline-block;width:7px;height:7px;border-radius:50%;background:#20A69A;"></span><span style="font-size:.7rem;font-weight:800;letter-spacing:.08em;color:#63758C;">ANALYTICS WORKSPACE</span></div></div>""", unsafe_allow_html=True)
 
 st.markdown('''<div class="hero">
   <div class="hero-kicker">BUSINESS INTELLIGENCE · DATA ANALYTICS</div>
