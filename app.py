@@ -47,8 +47,14 @@ hr {border-color:#E4EAF2;margin:1.2rem 0;}
 
 /* V2 visual refresh: stronger hierarchy, contrast and dashboard surfaces */
 #MainMenu {visibility:hidden;} footer {visibility:hidden;}
-/* Remove Streamlit's translucent top chrome so it cannot cover the brand header */
-[data-testid="stHeader"] {display:none !important;height:0 !important;min-height:0 !important;}
+/* Keep Streamlit header controls available so the sidebar can be reopened.
+   Blend the header into the app background instead of hiding it. */
+[data-testid="stHeader"] {
+    display:flex !important;
+    background:rgba(244,247,251,.96) !important;
+    height:3rem !important;
+}
+[data-testid="stHeader"] button {color:#173B5B !important;}
 [data-testid="stToolbar"] {display:none !important;}
 [data-testid="stDecoration"] {display:none !important;}
 [data-testid="stAppViewContainer"] > .main {padding-top:0 !important;}
