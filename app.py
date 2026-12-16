@@ -47,8 +47,13 @@ hr {border-color:#E4EAF2;margin:1.2rem 0;}
 
 /* V2 visual refresh: stronger hierarchy, contrast and dashboard surfaces */
 #MainMenu {visibility:hidden;} footer {visibility:hidden;}
-[data-testid="stHeader"] {background:rgba(246,249,253,.82);}
-.block-container {padding-top:1.05rem;max-width:1660px;padding-left:2.4rem;padding-right:2.4rem;}
+/* Remove Streamlit's translucent top chrome so it cannot cover the brand header */
+[data-testid="stHeader"] {display:none !important;height:0 !important;min-height:0 !important;}
+[data-testid="stToolbar"] {display:none !important;}
+[data-testid="stDecoration"] {display:none !important;}
+[data-testid="stAppViewContainer"] > .main {padding-top:0 !important;}
+
+.block-container {padding-top:1.35rem;max-width:1660px;padding-left:2.4rem;padding-right:2.4rem;}
 .stApp {background:#F4F7FB;}
 [data-testid="stSidebar"] {background:linear-gradient(180deg,#0B1730 0%,#142C4A 58%,#17485B 100%);}
 [data-testid="stSidebar"] > div:first-child {padding-top:1.4rem;}
@@ -78,6 +83,42 @@ h2,h3 {letter-spacing:-.045em;}
 .stSubheader {margin-top:.25rem;}
 .insight {background:linear-gradient(110deg,#EAF2FF 0%,#EFFAF8 100%);border:1px solid #D9E7F2;border-left:4px solid #18A5A0;border-radius:15px;padding:17px 20px;box-shadow:0 8px 20px rgba(24,45,76,.035);}
 @media(max-width:900px){.block-container{padding-left:1rem;padding-right:1rem}.hero{padding:25px}.hero-title{font-size:1.9rem}}
+
+/* Always-visible upload controls in the dark sidebar */
+[data-testid="stSidebar"] [data-testid="stFileUploader"] section {
+    background: rgba(255,255,255,.075) !important;
+    border: 1px dashed rgba(177,211,235,.62) !important;
+    border-radius: 14px !important;
+    padding: 14px !important;
+}
+[data-testid="stSidebar"] [data-testid="stFileUploader"] section > div {
+    color: #EAF3FC !important;
+}
+[data-testid="stSidebar"] [data-testid="stFileUploader"] button,
+[data-testid="stSidebar"] [data-testid="stFileUploader"] button[kind="secondary"] {
+    background: linear-gradient(105deg,#3D76E8 0%,#16A6A1 100%) !important;
+    color: #FFFFFF !important;
+    border: 0 !important;
+    border-radius: 10px !important;
+    min-height: 42px !important;
+    padding: 0 18px !important;
+    font-weight: 800 !important;
+    box-shadow: 0 5px 14px rgba(0,0,0,.18) !important;
+    opacity: 1 !important;
+}
+[data-testid="stSidebar"] [data-testid="stFileUploader"] button * {
+    color: #FFFFFF !important;
+    fill: #FFFFFF !important;
+    opacity: 1 !important;
+}
+[data-testid="stSidebar"] [data-testid="stFileUploader"] button:hover {
+    filter: brightness(1.10) !important;
+    transform: translateY(-1px);
+}
+[data-testid="stSidebar"] [data-testid="stFileUploader"] small,
+[data-testid="stSidebar"] [data-testid="stFileUploader"] [data-testid="stFileUploaderDropzoneInstructions"] {
+    color: #D6E5F2 !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
