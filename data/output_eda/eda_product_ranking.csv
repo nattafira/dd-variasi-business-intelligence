@@ -1,0 +1,17 @@
+sales_group,rank,total_units,avg_per_day,max_in_a_day,share_pct,cum_share_pct,zero_sales_days_pct
+Spion,1,553,3.01,6,11.7,11.7,0.0
+Baut,2,532,2.89,5,11.3,23.0,0.0
+Handle rem,3,455,2.47,5,9.7,32.7,0.0
+Sarung jok motor,4,454,2.47,5,9.6,42.3,0.0
+Air radiator,5,295,1.6,3,6.3,48.6,22.8
+Kunci ring pas,6,265,1.44,3,5.6,54.2,25.0
+Shockbreaker,7,264,1.43,4,5.6,59.8,24.5
+Klakson,8,262,1.42,4,5.6,65.4,23.9
+Standar dua motor,9,256,1.39,4,5.4,70.8,26.6
+Standar satu motor,10,255,1.39,4,5.4,76.2,23.4
+Chainlube,11,252,1.37,3,5.4,81.6,31.0
+Minyak rem,12,184,1.0,2,3.9,85.5,34.8
+Sanpoly,13,176,0.96,2,3.7,89.2,35.9
+Carbu cleaner,14,174,0.95,2,3.7,92.9,34.8
+Semir ban,15,170,0.92,2,3.6,96.5,36.4
+Gembok cakram,16,162,0.88,2,3.4,99.9,39.7

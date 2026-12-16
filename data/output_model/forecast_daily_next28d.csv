@@ -1,0 +1,449 @@
+date,sales_group,forecast_qty,minggu_ke
+2026-11-01,Air radiator,2.375,1
+2026-11-01,Baut,1.75,1
+2026-11-01,Carbu cleaner,0.5,1
+2026-11-01,Chainlube,1.875,1
+2026-11-01,Gembok cakram,1.125,1
+2026-11-01,Handle rem,4.0,1
+2026-11-01,Klakson,2.375,1
+2026-11-01,Kunci ring pas,1.0,1
+2026-11-01,Minyak rem,0.625,1
+2026-11-01,Sanpoly,0.75,1
+2026-11-01,Sarung jok motor,3.875,1
+2026-11-01,Semir ban,0.375,1
+2026-11-01,Shockbreaker,2.625,1
+2026-11-01,Spion,4.75,1
+2026-11-01,Standar dua motor,3.125,1
+2026-11-01,Standar satu motor,2.5,1
+2026-11-02,Air radiator,1.25,1
+2026-11-02,Baut,2.875,1
+2026-11-02,Carbu cleaner,1.25,1
+2026-11-02,Chainlube,1.5,1
+2026-11-02,Gembok cakram,0.875,1
+2026-11-02,Handle rem,2.125,1
+2026-11-02,Klakson,0.75,1
+2026-11-02,Kunci ring pas,1.125,1
+2026-11-02,Minyak rem,0.75,1
+2026-11-02,Sanpoly,0.75,1
+2026-11-02,Sarung jok motor,2.25,1
+2026-11-02,Semir ban,1.0,1
+2026-11-02,Shockbreaker,1.25,1
+2026-11-02,Spion,2.625,1
+2026-11-02,Standar dua motor,0.875,1
+2026-11-02,Standar satu motor,0.5,1
+2026-11-03,Air radiator,1.5,1
+2026-11-03,Baut,2.75,1
+2026-11-03,Carbu cleaner,0.5,1
+2026-11-03,Chainlube,0.875,1
+2026-11-03,Gembok cakram,0.875,1
+2026-11-03,Handle rem,2.0,1
+2026-11-03,Klakson,0.875,1
+2026-11-03,Kunci ring pas,1.0,1
+2026-11-03,Minyak rem,0.875,1
+2026-11-03,Sanpoly,1.375,1
+2026-11-03,Sarung jok motor,2.375,1
+2026-11-03,Semir ban,0.5,1
+2026-11-03,Shockbreaker,1.25,1
+2026-11-03,Spion,2.75,1
+2026-11-03,Standar dua motor,0.625,1
+2026-11-03,Standar satu motor,1.0,1
+2026-11-04,Air radiator,1.625,1
+2026-11-04,Baut,3.5,1
+2026-11-04,Carbu cleaner,1.375,1
+2026-11-04,Chainlube,1.0,1
+2026-11-04,Gembok cakram,1.25,1
+2026-11-04,Handle rem,2.125,1
+2026-11-04,Klakson,1.25,1
+2026-11-04,Kunci ring pas,1.125,1
+2026-11-04,Minyak rem,0.625,1
+2026-11-04,Sanpoly,0.75,1
+2026-11-04,Sarung jok motor,2.25,1
+2026-11-04,Semir ban,1.0,1
+2026-11-04,Shockbreaker,0.5,1
+2026-11-04,Spion,2.25,1
+2026-11-04,Standar dua motor,1.25,1
+2026-11-04,Standar satu motor,1.25,1
+2026-11-05,Air radiator,1.625,1
+2026-11-05,Baut,3.25,1
+2026-11-05,Carbu cleaner,0.875,1
+2026-11-05,Chainlube,1.25,1
+2026-11-05,Gembok cakram,1.125,1
+2026-11-05,Handle rem,1.875,1
+2026-11-05,Klakson,1.125,1
+2026-11-05,Kunci ring pas,1.125,1
+2026-11-05,Minyak rem,1.125,1
+2026-11-05,Sanpoly,1.0,1
+2026-11-05,Sarung jok motor,2.25,1
+2026-11-05,Semir ban,1.0,1
+2026-11-05,Shockbreaker,0.875,1
+2026-11-05,Spion,2.25,1
+2026-11-05,Standar dua motor,1.125,1
+2026-11-05,Standar satu motor,1.0,1
+2026-11-06,Air radiator,1.125,1
+2026-11-06,Baut,2.875,1
+2026-11-06,Carbu cleaner,0.375,1
+2026-11-06,Chainlube,1.625,1
+2026-11-06,Gembok cakram,1.125,1
+2026-11-06,Handle rem,1.875,1
+2026-11-06,Klakson,1.125,1
+2026-11-06,Kunci ring pas,1.0,1
+2026-11-06,Minyak rem,0.875,1
+2026-11-06,Sanpoly,1.375,1
+2026-11-06,Sarung jok motor,2.0,1
+2026-11-06,Semir ban,1.0,1
+2026-11-06,Shockbreaker,1.0,1
+2026-11-06,Spion,3.125,1
+2026-11-06,Standar dua motor,1.125,1
+2026-11-06,Standar satu motor,0.75,1
+2026-11-07,Air radiator,1.375,1
+2026-11-07,Baut,3.875,1
+2026-11-07,Carbu cleaner,1.125,1
+2026-11-07,Chainlube,1.5,1
+2026-11-07,Gembok cakram,1.125,1
+2026-11-07,Handle rem,3.25,1
+2026-11-07,Klakson,2.5,1
+2026-11-07,Kunci ring pas,1.375,1
+2026-11-07,Minyak rem,0.875,1
+2026-11-07,Sanpoly,1.0,1
+2026-11-07,Sarung jok motor,3.5,1
+2026-11-07,Semir ban,1.125,1
+2026-11-07,Shockbreaker,2.5,1
+2026-11-07,Spion,4.25,1
+2026-11-07,Standar dua motor,2.5,1
+2026-11-07,Standar satu motor,2.25,1
+2026-11-08,Air radiator,2.375,2
+2026-11-08,Baut,1.75,2
+2026-11-08,Carbu cleaner,0.5,2
+2026-11-08,Chainlube,1.875,2
+2026-11-08,Gembok cakram,1.125,2
+2026-11-08,Handle rem,4.0,2
+2026-11-08,Klakson,2.375,2
+2026-11-08,Kunci ring pas,1.0,2
+2026-11-08,Minyak rem,0.625,2
+2026-11-08,Sanpoly,0.75,2
+2026-11-08,Sarung jok motor,3.875,2
+2026-11-08,Semir ban,0.375,2
+2026-11-08,Shockbreaker,2.625,2
+2026-11-08,Spion,4.75,2
+2026-11-08,Standar dua motor,3.125,2
+2026-11-08,Standar satu motor,2.5,2
+2026-11-09,Air radiator,1.25,2
+2026-11-09,Baut,2.875,2
+2026-11-09,Carbu cleaner,1.25,2
+2026-11-09,Chainlube,1.5,2
+2026-11-09,Gembok cakram,0.875,2
+2026-11-09,Handle rem,2.125,2
+2026-11-09,Klakson,0.75,2
+2026-11-09,Kunci ring pas,1.125,2
+2026-11-09,Minyak rem,0.75,2
+2026-11-09,Sanpoly,0.75,2
+2026-11-09,Sarung jok motor,2.25,2
+2026-11-09,Semir ban,1.0,2
+2026-11-09,Shockbreaker,1.25,2
+2026-11-09,Spion,2.625,2
+2026-11-09,Standar dua motor,0.875,2
+2026-11-09,Standar satu motor,0.5,2
+2026-11-10,Air radiator,1.5,2
+2026-11-10,Baut,2.75,2
+2026-11-10,Carbu cleaner,0.5,2
+2026-11-10,Chainlube,0.875,2
+2026-11-10,Gembok cakram,0.875,2
+2026-11-10,Handle rem,2.0,2
+2026-11-10,Klakson,0.875,2
+2026-11-10,Kunci ring pas,1.0,2
+2026-11-10,Minyak rem,0.875,2
+2026-11-10,Sanpoly,1.375,2
+2026-11-10,Sarung jok motor,2.375,2
+2026-11-10,Semir ban,0.5,2
+2026-11-10,Shockbreaker,1.25,2
+2026-11-10,Spion,2.75,2
+2026-11-10,Standar dua motor,0.625,2
+2026-11-10,Standar satu motor,1.0,2
+2026-11-11,Air radiator,1.625,2
+2026-11-11,Baut,3.5,2
+2026-11-11,Carbu cleaner,1.375,2
+2026-11-11,Chainlube,1.0,2
+2026-11-11,Gembok cakram,1.25,2
+2026-11-11,Handle rem,2.125,2
+2026-11-11,Klakson,1.25,2
+2026-11-11,Kunci ring pas,1.125,2
+2026-11-11,Minyak rem,0.625,2
+2026-11-11,Sanpoly,0.75,2
+2026-11-11,Sarung jok motor,2.25,2
+2026-11-11,Semir ban,1.0,2
+2026-11-11,Shockbreaker,0.5,2
+2026-11-11,Spion,2.25,2
+2026-11-11,Standar dua motor,1.25,2
+2026-11-11,Standar satu motor,1.25,2
+2026-11-12,Air radiator,1.625,2
+2026-11-12,Baut,3.25,2
+2026-11-12,Carbu cleaner,0.875,2
+2026-11-12,Chainlube,1.25,2
+2026-11-12,Gembok cakram,1.125,2
+2026-11-12,Handle rem,1.875,2
+2026-11-12,Klakson,1.125,2
+2026-11-12,Kunci ring pas,1.125,2
+2026-11-12,Minyak rem,1.125,2
+2026-11-12,Sanpoly,1.0,2
+2026-11-12,Sarung jok motor,2.25,2
+2026-11-12,Semir ban,1.0,2
+2026-11-12,Shockbreaker,0.875,2
+2026-11-12,Spion,2.25,2
+2026-11-12,Standar dua motor,1.125,2
+2026-11-12,Standar satu motor,1.0,2
+2026-11-13,Air radiator,1.125,2
+2026-11-13,Baut,2.875,2
+2026-11-13,Carbu cleaner,0.375,2
+2026-11-13,Chainlube,1.625,2
+2026-11-13,Gembok cakram,1.125,2
+2026-11-13,Handle rem,1.875,2
+2026-11-13,Klakson,1.125,2
+2026-11-13,Kunci ring pas,1.0,2
+2026-11-13,Minyak rem,0.875,2
+2026-11-13,Sanpoly,1.375,2
+2026-11-13,Sarung jok motor,2.0,2
+2026-11-13,Semir ban,1.0,2
+2026-11-13,Shockbreaker,1.0,2
+2026-11-13,Spion,3.125,2
+2026-11-13,Standar dua motor,1.125,2
+2026-11-13,Standar satu motor,0.75,2
+2026-11-14,Air radiator,1.375,2
+2026-11-14,Baut,3.875,2
+2026-11-14,Carbu cleaner,1.125,2
+2026-11-14,Chainlube,1.5,2
+2026-11-14,Gembok cakram,1.125,2
+2026-11-14,Handle rem,3.25,2
+2026-11-14,Klakson,2.5,2
+2026-11-14,Kunci ring pas,1.375,2
+2026-11-14,Minyak rem,0.875,2
+2026-11-14,Sanpoly,1.0,2
+2026-11-14,Sarung jok motor,3.5,2
+2026-11-14,Semir ban,1.125,2
+2026-11-14,Shockbreaker,2.5,2
+2026-11-14,Spion,4.25,2
+2026-11-14,Standar dua motor,2.5,2
+2026-11-14,Standar satu motor,2.25,2
+2026-11-15,Air radiator,2.375,3
+2026-11-15,Baut,1.75,3
+2026-11-15,Carbu cleaner,0.5,3
+2026-11-15,Chainlube,1.875,3
+2026-11-15,Gembok cakram,1.125,3
+2026-11-15,Handle rem,4.0,3
+2026-11-15,Klakson,2.375,3
+2026-11-15,Kunci ring pas,1.0,3
+2026-11-15,Minyak rem,0.625,3
+2026-11-15,Sanpoly,0.75,3
+2026-11-15,Sarung jok motor,3.875,3
+2026-11-15,Semir ban,0.375,3
+2026-11-15,Shockbreaker,2.625,3
+2026-11-15,Spion,4.75,3
+2026-11-15,Standar dua motor,3.125,3
+2026-11-15,Standar satu motor,2.5,3
+2026-11-16,Air radiator,1.25,3
+2026-11-16,Baut,2.875,3
+2026-11-16,Carbu cleaner,1.25,3
+2026-11-16,Chainlube,1.5,3
+2026-11-16,Gembok cakram,0.875,3
+2026-11-16,Handle rem,2.125,3
+2026-11-16,Klakson,0.75,3
+2026-11-16,Kunci ring pas,1.125,3
+2026-11-16,Minyak rem,0.75,3
+2026-11-16,Sanpoly,0.75,3
+2026-11-16,Sarung jok motor,2.25,3
+2026-11-16,Semir ban,1.0,3
+2026-11-16,Shockbreaker,1.25,3
+2026-11-16,Spion,2.625,3
+2026-11-16,Standar dua motor,0.875,3
+2026-11-16,Standar satu motor,0.5,3
+2026-11-17,Air radiator,1.5,3
+2026-11-17,Baut,2.75,3
+2026-11-17,Carbu cleaner,0.5,3
+2026-11-17,Chainlube,0.875,3
+2026-11-17,Gembok cakram,0.875,3
+2026-11-17,Handle rem,2.0,3
+2026-11-17,Klakson,0.875,3
+2026-11-17,Kunci ring pas,1.0,3
+2026-11-17,Minyak rem,0.875,3
+2026-11-17,Sanpoly,1.375,3
+2026-11-17,Sarung jok motor,2.375,3
+2026-11-17,Semir ban,0.5,3
+2026-11-17,Shockbreaker,1.25,3
+2026-11-17,Spion,2.75,3
+2026-11-17,Standar dua motor,0.625,3
+2026-11-17,Standar satu motor,1.0,3
+2026-11-18,Air radiator,1.625,3
+2026-11-18,Baut,3.5,3
+2026-11-18,Carbu cleaner,1.375,3
+2026-11-18,Chainlube,1.0,3
+2026-11-18,Gembok cakram,1.25,3
+2026-11-18,Handle rem,2.125,3
+2026-11-18,Klakson,1.25,3
+2026-11-18,Kunci ring pas,1.125,3
+2026-11-18,Minyak rem,0.625,3
+2026-11-18,Sanpoly,0.75,3
+2026-11-18,Sarung jok motor,2.25,3
+2026-11-18,Semir ban,1.0,3
+2026-11-18,Shockbreaker,0.5,3
+2026-11-18,Spion,2.25,3
+2026-11-18,Standar dua motor,1.25,3
+2026-11-18,Standar satu motor,1.25,3
+2026-11-19,Air radiator,1.625,3
+2026-11-19,Baut,3.25,3
+2026-11-19,Carbu cleaner,0.875,3
+2026-11-19,Chainlube,1.25,3
+2026-11-19,Gembok cakram,1.125,3
+2026-11-19,Handle rem,1.875,3
+2026-11-19,Klakson,1.125,3
+2026-11-19,Kunci ring pas,1.125,3
+2026-11-19,Minyak rem,1.125,3
+2026-11-19,Sanpoly,1.0,3
+2026-11-19,Sarung jok motor,2.25,3
+2026-11-19,Semir ban,1.0,3
+2026-11-19,Shockbreaker,0.875,3
+2026-11-19,Spion,2.25,3
+2026-11-19,Standar dua motor,1.125,3
+2026-11-19,Standar satu motor,1.0,3
+2026-11-20,Air radiator,1.125,3
+2026-11-20,Baut,2.875,3
+2026-11-20,Carbu cleaner,0.375,3
+2026-11-20,Chainlube,1.625,3
+2026-11-20,Gembok cakram,1.125,3
+2026-11-20,Handle rem,1.875,3
+2026-11-20,Klakson,1.125,3
+2026-11-20,Kunci ring pas,1.0,3
+2026-11-20,Minyak rem,0.875,3
+2026-11-20,Sanpoly,1.375,3
+2026-11-20,Sarung jok motor,2.0,3
+2026-11-20,Semir ban,1.0,3
+2026-11-20,Shockbreaker,1.0,3
+2026-11-20,Spion,3.125,3
+2026-11-20,Standar dua motor,1.125,3
+2026-11-20,Standar satu motor,0.75,3
+2026-11-21,Air radiator,1.375,3
+2026-11-21,Baut,3.875,3
+2026-11-21,Carbu cleaner,1.125,3
+2026-11-21,Chainlube,1.5,3
+2026-11-21,Gembok cakram,1.125,3
+2026-11-21,Handle rem,3.25,3
+2026-11-21,Klakson,2.5,3
+2026-11-21,Kunci ring pas,1.375,3
+2026-11-21,Minyak rem,0.875,3
+2026-11-21,Sanpoly,1.0,3
+2026-11-21,Sarung jok motor,3.5,3
+2026-11-21,Semir ban,1.125,3
+2026-11-21,Shockbreaker,2.5,3
+2026-11-21,Spion,4.25,3
+2026-11-21,Standar dua motor,2.5,3
+2026-11-21,Standar satu motor,2.25,3
+2026-11-22,Air radiator,2.375,4
+2026-11-22,Baut,1.75,4
+2026-11-22,Carbu cleaner,0.5,4
+2026-11-22,Chainlube,1.875,4
+2026-11-22,Gembok cakram,1.125,4
+2026-11-22,Handle rem,4.0,4
+2026-11-22,Klakson,2.375,4
+2026-11-22,Kunci ring pas,1.0,4
+2026-11-22,Minyak rem,0.625,4
+2026-11-22,Sanpoly,0.75,4
+2026-11-22,Sarung jok motor,3.875,4
+2026-11-22,Semir ban,0.375,4
+2026-11-22,Shockbreaker,2.625,4
+2026-11-22,Spion,4.75,4
+2026-11-22,Standar dua motor,3.125,4
+2026-11-22,Standar satu motor,2.5,4
+2026-11-23,Air radiator,1.25,4
+2026-11-23,Baut,2.875,4
+2026-11-23,Carbu cleaner,1.25,4
+2026-11-23,Chainlube,1.5,4
+2026-11-23,Gembok cakram,0.875,4
+2026-11-23,Handle rem,2.125,4
+2026-11-23,Klakson,0.75,4
+2026-11-23,Kunci ring pas,1.125,4
+2026-11-23,Minyak rem,0.75,4
+2026-11-23,Sanpoly,0.75,4
+2026-11-23,Sarung jok motor,2.25,4
+2026-11-23,Semir ban,1.0,4
+2026-11-23,Shockbreaker,1.25,4
+2026-11-23,Spion,2.625,4
+2026-11-23,Standar dua motor,0.875,4
+2026-11-23,Standar satu motor,0.5,4
+2026-11-24,Air radiator,1.5,4
+2026-11-24,Baut,2.75,4
+2026-11-24,Carbu cleaner,0.5,4
+2026-11-24,Chainlube,0.875,4
+2026-11-24,Gembok cakram,0.875,4
+2026-11-24,Handle rem,2.0,4
+2026-11-24,Klakson,0.875,4
+2026-11-24,Kunci ring pas,1.0,4
+2026-11-24,Minyak rem,0.875,4
+2026-11-24,Sanpoly,1.375,4
+2026-11-24,Sarung jok motor,2.375,4
+2026-11-24,Semir ban,0.5,4
+2026-11-24,Shockbreaker,1.25,4
+2026-11-24,Spion,2.75,4
+2026-11-24,Standar dua motor,0.625,4
+2026-11-24,Standar satu motor,1.0,4
+2026-11-25,Air radiator,1.625,4
+2026-11-25,Baut,3.5,4
+2026-11-25,Carbu cleaner,1.375,4
+2026-11-25,Chainlube,1.0,4
+2026-11-25,Gembok cakram,1.25,4
+2026-11-25,Handle rem,2.125,4
+2026-11-25,Klakson,1.25,4
+2026-11-25,Kunci ring pas,1.125,4
+2026-11-25,Minyak rem,0.625,4
+2026-11-25,Sanpoly,0.75,4
+2026-11-25,Sarung jok motor,2.25,4
+2026-11-25,Semir ban,1.0,4
+2026-11-25,Shockbreaker,0.5,4
+2026-11-25,Spion,2.25,4
+2026-11-25,Standar dua motor,1.25,4
+2026-11-25,Standar satu motor,1.25,4
+2026-11-26,Air radiator,1.625,4
+2026-11-26,Baut,3.25,4
+2026-11-26,Carbu cleaner,0.875,4
+2026-11-26,Chainlube,1.25,4
+2026-11-26,Gembok cakram,1.125,4
+2026-11-26,Handle rem,1.875,4
+2026-11-26,Klakson,1.125,4
+2026-11-26,Kunci ring pas,1.125,4
+2026-11-26,Minyak rem,1.125,4
+2026-11-26,Sanpoly,1.0,4
+2026-11-26,Sarung jok motor,2.25,4
+2026-11-26,Semir ban,1.0,4
+2026-11-26,Shockbreaker,0.875,4
+2026-11-26,Spion,2.25,4
+2026-11-26,Standar dua motor,1.125,4
+2026-11-26,Standar satu motor,1.0,4
+2026-11-27,Air radiator,1.125,4
+2026-11-27,Baut,2.875,4
+2026-11-27,Carbu cleaner,0.375,4
+2026-11-27,Chainlube,1.625,4
+2026-11-27,Gembok cakram,1.125,4
+2026-11-27,Handle rem,1.875,4
+2026-11-27,Klakson,1.125,4
+2026-11-27,Kunci ring pas,1.0,4
+2026-11-27,Minyak rem,0.875,4
+2026-11-27,Sanpoly,1.375,4
+2026-11-27,Sarung jok motor,2.0,4
+2026-11-27,Semir ban,1.0,4
+2026-11-27,Shockbreaker,1.0,4
+2026-11-27,Spion,3.125,4
+2026-11-27,Standar dua motor,1.125,4
+2026-11-27,Standar satu motor,0.75,4
+2026-11-28,Air radiator,1.375,4
+2026-11-28,Baut,3.875,4
+2026-11-28,Carbu cleaner,1.125,4
+2026-11-28,Chainlube,1.5,4
+2026-11-28,Gembok cakram,1.125,4
+2026-11-28,Handle rem,3.25,4
+2026-11-28,Klakson,2.5,4
+2026-11-28,Kunci ring pas,1.375,4
+2026-11-28,Minyak rem,0.875,4
+2026-11-28,Sanpoly,1.0,4
+2026-11-28,Sarung jok motor,3.5,4
+2026-11-28,Semir ban,1.125,4
+2026-11-28,Shockbreaker,2.5,4
+2026-11-28,Spion,4.25,4
+2026-11-28,Standar dua motor,2.5,4
+2026-11-28,Standar satu motor,2.25,4

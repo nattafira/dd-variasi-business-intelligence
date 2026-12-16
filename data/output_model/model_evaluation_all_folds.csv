@@ -1,0 +1,29 @@
+fold,model,MAPE_mingguan,WAPE_mingguan,MAPE_harian,MAE_harian,MAPE_total_harian
+Validasi 1,MA7 (baseline wajib),27.181,22.911,43.151,0.927,13.566
+Validasi 1,MA28,23.446,18.935,41.48,0.907,13.718
+Validasi 1,Rata-rata per hari,21.564,16.341,43.905,0.891,8.351
+Validasi 1,HGB - fitur kalender,28.139,24.367,48.246,0.93,22.428
+Validasi 1,HGB - semua fitur,26.994,23.909,50.631,0.962,21.295
+Validasi 1,HGB - tuned,24.002,19.904,41.492,0.894,14.561
+Validasi 1,Ensemble (HGB tuned + Rata2 per hari),22.412,17.618,41.933,0.882,11.178
+Validasi 2,MA7 (baseline wajib),31.763,23.212,47.708,0.942,25.104
+Validasi 2,MA28,26.478,20.146,48.359,0.933,25.23
+Validasi 2,Rata-rata per hari,22.865,16.606,46.526,0.867,14.5
+Validasi 2,HGB - fitur kalender,25.156,17.735,47.878,0.878,16.286
+Validasi 2,HGB - semua fitur,25.038,17.641,48.344,0.867,15.779
+Validasi 2,HGB - tuned,24.198,17.432,43.501,0.857,16.577
+Validasi 2,Ensemble (HGB tuned + Rata2 per hari),23.3,16.697,44.366,0.856,15.433
+Validasi 3,MA7 (baseline wajib),32.3,22.644,44.257,0.887,21.651
+Validasi 3,MA28,27.43,18.214,40.043,0.873,19.566
+Validasi 3,Rata-rata per hari,28.288,17.757,40.903,0.826,12.307
+Validasi 3,HGB - fitur kalender,31.017,19.979,41.816,0.842,11.901
+Validasi 3,HGB - semua fitur,28.262,19.798,41.532,0.816,10.994
+Validasi 3,HGB - tuned,28.35,18.458,36.411,0.79,10.986
+Validasi 3,Ensemble (HGB tuned + Rata2 per hari),28.035,17.809,37.574,0.797,11.55
+UJI,MA7 (baseline wajib),33.611,22.33,46.686,0.922,20.381
+UJI,MA28,29.284,20.111,43.237,0.912,19.63
+UJI,Rata-rata per hari,28.794,20.146,43.809,0.875,15.019
+UJI,HGB - fitur kalender,29.779,21.116,44.201,0.872,12.56
+UJI,HGB - semua fitur,27.07,22.313,42.721,0.871,13.345
+UJI,HGB - tuned,28.314,21.28,39.933,0.853,13.547
+UJI,Ensemble (HGB tuned + Rata2 per hari),28.233,20.494,41.1,0.858,14.283

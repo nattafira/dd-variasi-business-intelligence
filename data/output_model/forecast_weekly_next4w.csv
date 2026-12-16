@@ -1,0 +1,65 @@
+sales_group,minggu_ke,forecast_week_qty,lower_p10,upper_p90
+Air radiator,1,10.9,7,15
+Air radiator,2,10.9,7,15
+Air radiator,3,10.9,7,15
+Air radiator,4,10.9,7,15
+Baut,1,20.9,14,28
+Baut,2,20.9,14,28
+Baut,3,20.9,14,28
+Baut,4,20.9,14,28
+Carbu cleaner,1,6.0,4,8
+Carbu cleaner,2,6.0,4,8
+Carbu cleaner,3,6.0,4,8
+Carbu cleaner,4,6.0,4,8
+Chainlube,1,9.6,6,13
+Chainlube,2,9.6,6,13
+Chainlube,3,9.6,6,13
+Chainlube,4,9.6,6,13
+Gembok cakram,1,7.5,5,10
+Gembok cakram,2,7.5,5,10
+Gembok cakram,3,7.5,5,10
+Gembok cakram,4,7.5,5,10
+Handle rem,1,17.2,11,23
+Handle rem,2,17.2,11,23
+Handle rem,3,17.2,11,23
+Handle rem,4,17.2,11,23
+Klakson,1,10.0,6,14
+Klakson,2,10.0,6,14
+Klakson,3,10.0,6,14
+Klakson,4,10.0,6,14
+Kunci ring pas,1,7.8,5,11
+Kunci ring pas,2,7.8,5,11
+Kunci ring pas,3,7.8,5,11
+Kunci ring pas,4,7.8,5,11
+Minyak rem,1,5.8,3,8
+Minyak rem,2,5.8,3,8
+Minyak rem,3,5.8,3,8
+Minyak rem,4,5.8,3,8
+Sanpoly,1,7.0,4,10
+Sanpoly,2,7.0,4,10
+Sanpoly,3,7.0,4,10
+Sanpoly,4,7.0,4,10
+Sarung jok motor,1,18.5,12,25
+Sarung jok motor,2,18.5,12,25
+Sarung jok motor,3,18.5,12,25
+Sarung jok motor,4,18.5,12,25
+Semir ban,1,6.0,4,8
+Semir ban,2,6.0,4,8
+Semir ban,3,6.0,4,8
+Semir ban,4,6.0,4,8
+Shockbreaker,1,10.0,6,14
+Shockbreaker,2,10.0,6,14
+Shockbreaker,3,10.0,6,14
+Shockbreaker,4,10.0,6,14
+Spion,1,22.0,14,30
+Spion,2,22.0,14,30
+Spion,3,22.0,14,30
+Spion,4,22.0,14,30
+Standar dua motor,1,10.6,7,15
+Standar dua motor,2,10.6,7,15
+Standar dua motor,3,10.6,7,15
+Standar dua motor,4,10.6,7,15
+Standar satu motor,1,9.2,6,13
+Standar satu motor,2,9.2,6,13
+Standar satu motor,3,9.2,6,13
+Standar satu motor,4,9.2,6,13

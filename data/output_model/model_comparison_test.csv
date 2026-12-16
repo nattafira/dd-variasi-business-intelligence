@@ -1,0 +1,8 @@
+model,MAPE_mingguan,WAPE_mingguan,MAPE_harian,MAE_harian,MAPE_total_harian
+MA7 (baseline wajib),33.61,22.33,46.69,0.92,20.38
+MA28,29.28,20.11,43.24,0.91,19.63
+Rata-rata per hari,28.79,20.15,43.81,0.88,15.02
+HGB - fitur kalender,29.78,21.12,44.2,0.87,12.56
+HGB - semua fitur,27.07,22.31,42.72,0.87,13.34
+HGB - tuned,28.31,21.28,39.93,0.85,13.55
+Ensemble (HGB tuned + Rata2 per hari),28.23,20.49,41.1,0.86,14.28

@@ -1,0 +1,17 @@
+sales_group,mean_weekday,p90_weekday,max_weekday,mean_weekend,p90_weekend,max_weekend
+Spion,2.53,4.0,4,4.17,5.8,6
+Baut,2.92,5.0,5,2.83,5.0,5
+Handle rem,2.07,3.0,3,3.47,5.0,5
+Sarung jok motor,2.06,3.0,3,3.47,5.0,5
+Air radiator,1.6,3.0,3,1.62,3.0,3
+Kunci ring pas,1.43,3.0,3,1.47,3.0,3
+Shockbreaker,0.98,2.0,2,2.57,4.0,4
+Klakson,1.03,2.0,2,2.4,3.8,4
+Standar dua motor,0.93,2.0,2,2.53,4.0,4
+Standar satu motor,0.97,2.0,2,2.42,3.0,4
+Chainlube,1.33,3.0,3,1.47,3.0,3
+Minyak rem,1.02,2.0,2,0.94,2.0,2
+Sanpoly,0.98,2.0,2,0.91,2.0,2
+Carbu cleaner,0.98,2.0,2,0.87,2.0,2
+Semir ban,1.01,2.0,2,0.72,2.0,2
+Gembok cakram,0.83,2.0,2,1.0,2.0,2

@@ -1,0 +1,17 @@
+sales_group,hari_kerja,akhir_pekan,uplift_pct,asumsi_efek_weekend
+Standar dua motor,0.93,2.53,171.0,True
+Shockbreaker,0.98,2.57,163.0,True
+Standar satu motor,0.97,2.42,149.0,True
+Klakson,1.03,2.4,133.0,True
+Sarung jok motor,2.06,3.47,68.0,True
+Handle rem,2.07,3.47,68.0,True
+Spion,2.53,4.17,65.0,True
+Gembok cakram,0.83,1.0,20.0,False
+Chainlube,1.33,1.47,11.0,False
+Kunci ring pas,1.43,1.47,3.0,False
+Air radiator,1.6,1.62,2.0,False
+Baut,2.92,2.83,-3.0,False
+Sanpoly,0.98,0.91,-7.0,False
+Minyak rem,1.02,0.94,-8.0,False
+Carbu cleaner,0.98,0.87,-11.0,False
+Semir ban,1.01,0.72,-29.0,False
