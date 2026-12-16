@@ -47,15 +47,24 @@ hr {border-color:#E4EAF2;margin:1.2rem 0;}
 
 /* V2 visual refresh: stronger hierarchy, contrast and dashboard surfaces */
 #MainMenu {visibility:hidden;} footer {visibility:hidden;}
-/* Keep Streamlit header controls available so the sidebar can be reopened.
-   Blend the header into the app background instead of hiding it. */
+/* Keep Streamlit header so its sidebar expand/collapse control remains available.
+   Make the header blend into the dashboard instead of covering the brand area. */
 [data-testid="stHeader"] {
     display:flex !important;
+    visibility:visible !important;
     background:rgba(244,247,251,.96) !important;
-    height:3rem !important;
+    border-bottom:0 !important;
+    box-shadow:none !important;
+    height:2.75rem !important;
+    z-index:999990 !important;
 }
-[data-testid="stHeader"] button {color:#173B5B !important;}
-[data-testid="stToolbar"] {display:none !important;}
+[data-testid="stHeader"] button,
+[data-testid="stHeader"] [data-testid="stSidebarCollapsedControl"],
+[data-testid="stHeader"] [data-testid="stSidebarNav"] {
+    visibility:visible !important;
+    opacity:1 !important;
+}
+[data-testid="stToolbar"] {visibility:hidden !important;}
 [data-testid="stDecoration"] {display:none !important;}
 [data-testid="stAppViewContainer"] > .main {padding-top:0 !important;}
 
